@@ -12,7 +12,7 @@
 
 /* Begin PBXFileReference section */
 		E8208C5C2F1FADC500C10FBC /* Purcha.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Purcha.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		E82BB8CA2F201A3A00D5E582 /* Core */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Core; path = ../Core; sourceTree = SOURCE_ROOT; };
+		E820DF282F216DF60091B596 /* Core */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Core; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -69,7 +69,7 @@
 		E82BB8C92F2019BE00D5E582 /* Packages  */ = {
 			isa = PBXGroup;
 			children = (
-				E82BB8CA2F201A3A00D5E582 /* Core */,
+				E820DF282F216DF60091B596 /* Core */,
 			);
 			path = "Packages ";
 			sourceTree = "<group>";
